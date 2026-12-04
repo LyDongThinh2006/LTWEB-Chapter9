@@ -1,0 +1,7 @@
+target/
+docs/
+skills/
+.idea/
+.git/
+.smarttomcat/
+*.iml
